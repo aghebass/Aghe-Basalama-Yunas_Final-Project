@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Museum of Broken Things | Ruang Pameran</title>
+  <meta name="description" content="Museum virtual barang kenangan receh bertema kampus dan sehari-hari.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#katalog">Lewati ke katalog</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Museum of Broken Things</a>
+    <button id="navToggle" class="icon-btn nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html" class="active" aria-current="page">Pameran</a>
+      <a href="donasi.html">Donasi Artefak</a>
+      <a href="profile.html">Kurator</a>
+      <button id="themeToggle" class="icon-btn" aria-label="Ganti tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Barang rusak, hilang, dan terlupa. Semuanya pernah berarti.</h1>
+      <p>Koleksi kecil dari laci, tas, dan dompet mahasiswa. Klik sebuah artefak untuk membaca ceritanya.</p>
+    </section>
+
+    <section id="katalog" class="gallery" aria-labelledby="judulKatalog">
+      <h2 id="judulKatalog">Ruang Pameran Utama</h2>
+      <div class="filters" role="group" aria-label="Filter kategori">
+        <button class="filter-btn active" data-filter="Semua">Semua</button>
+        <button class="filter-btn" data-filter="Nostalgia">Nostalgia</button>
+        <button class="filter-btn" data-filter="Kocak">Kocak</button>
+        <button class="filter-btn" data-filter="Misteri">Misteri</button>
+      </div>
+      <p id="countInfo" class="count" aria-live="polite"></p>
+      <div id="artifactGrid" class="grid"></div>
+      <p id="emptyMsg" class="empty" hidden>Belum ada artefak di kategori ini. <a href="donasi.html">Donasikan satu</a>.</p>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" hidden>
+    <article class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div id="modalEmoji" class="modal-emoji" aria-hidden="true"></div>
+      <h2 id="modalTitle"></h2>
+      <p id="modalMeta" class="meta"></p>
+      <p id="modalStory"></p>
+      <button id="modalClose" class="btn">Tutup</button>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Museum of Broken Things. Dibuat untuk Final Project Study Club Web Basic.</p>
+  </footer>
+</body>
+</html>

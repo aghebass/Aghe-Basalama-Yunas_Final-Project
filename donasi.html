@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Museum of Broken Things | Donasi Artefak</title>
+  <meta name="description" content="Tambahkan barang kenanganmu ke koleksi museum.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#formDonasi">Lewati ke form</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Museum of Broken Things</a>
+    <button id="navToggle" class="icon-btn nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" class="main-nav" aria-label="Navigasi utama">
+      <a href="index.html">Pameran</a>
+      <a href="donasi.html" class="active" aria-current="page">Donasi Artefak</a>
+      <a href="profile.html">Kurator</a>
+      <button id="themeToggle" class="icon-btn" aria-label="Ganti tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Donasikan artefak</h1>
+      <p>Punya barang rusak yang masih kamu simpan? Isi form ini dan kurator akan memajangnya.</p>
+    </section>
+
+    <section class="form-section" aria-labelledby="judulForm">
+      <h2 id="judulForm" class="sr-only">Form donasi</h2>
+      <form id="formDonasi" novalidate>
+        <label for="nama">Nama barang</label>
+        <input type="text" id="nama" name="nama" maxlength="50" placeholder="Contoh: Kunci Kos Lama" required>
+
+        <label for="emoji">Ilustrasi (emoji)</label>
+        <select id="emoji" name="emoji">
+          <option value="🎟️">🎟️ Tiket</option>
+          <option value="🖊️">🖊️ Pulpen</option>
+          <option value="☂️">☂️ Payung</option>
+          <option value="💾">💾 Penyimpan data</option>
+          <option value="📿">📿 Gelang</option>
+          <option value="🔑">🔑 Kunci</option>
+          <option value="🧦">🧦 Kaus kaki</option>
+          <option value="📱">📱 Gawai</option>
+          <option value="🧸">🧸 Boneka</option>
+          <option value="📦">📦 Lainnya</option>
+        </select>
+
+        <label for="kategori">Kategori emosi</label>
+        <select id="kategori" name="kategori">
+          <option value="Nostalgia">Nostalgia</option>
+          <option value="Kocak">Kocak</option>
+          <option value="Misteri">Misteri</option>
+        </select>
+
+        <label for="tahun">Tahun ditemukan</label>
+        <input type="number" id="tahun" name="tahun" min="1990" max="2026" placeholder="2024" required>
+
+        <label for="cerita">Cerita barang ini</label>
+        <textarea id="cerita" name="cerita" rows="5" maxlength="400" placeholder="Ceritakan kenapa barang ini masih kamu simpan." required></textarea>
+
+        <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn">Kirim donasi</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Museum of Broken Things. Dibuat untuk Final Project Study Club Web Basic.</p>
+  </footer>
+</body>
+</html>
